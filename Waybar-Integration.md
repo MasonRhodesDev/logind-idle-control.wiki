@@ -16,7 +16,7 @@ if [[ -z "$SESSION" ]]; then
     exit 1
 fi
 
-logind-idle-control monitor 2>/dev/null | while IFS= read -r state; do
+$HOME/.local/bin/logind-idle-control monitor 2>/dev/null | while IFS= read -r state; do
     if [[ "$state" == "1" ]]; then
         echo '{"text":"󰅶","tooltip":"Idle inhibitor: ACTIVE\nClick to disable","class":"enabled","alt":"enabled"}'
     else
