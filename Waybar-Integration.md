@@ -37,7 +37,7 @@ Make executable: `chmod +x ~/.config/waybar/scripts/logind-idle-monitor.sh`
     "return-type": "json",
     "restart-interval": 3,
     "exec": "$HOME/.config/waybar/scripts/logind-idle-monitor.sh",
-    "on-click": "logind-idle-control toggle",
+    "on-click": "$HOME/.local/bin/logind-idle-control toggle",
     "escape": false
 }
 ```
